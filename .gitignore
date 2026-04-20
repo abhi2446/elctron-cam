@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Electron / build
+dist/
+build/
+out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# IDE
+.vscode/
+.vs/
